@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iTAP | Intelligent Asset Tracking App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#">
+        <img class="logo-image" src="logo.png" alt="iTAP logo" />
+        <span class="logo-text">Intelligent Asset Tracking App</span>
+      </a>
+      <div class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#insights">Insights</a>
+      </div>
+      <!-- <a class="btn btn-nav" href="#contact">Get Started</a> -->
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Wealth Intelligence for Households</p>
+          <h1>Your entire financial world, unified in one view.</h1>
+          <p>
+            iTAP helps individuals and families track investments across brokers,
+            mutual funds, asset classes, and members in a transparent, empowering dashboard.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="#dashboard">Explore Dashboard</a>
+            <a class="btn btn-secondary" href="#features">View Features</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <p class="panel-title">Consolidated Portfolio</p>
+          <div class="metrics">
+            <div class="metric-card">
+              <span>Total Assets</span>
+              <strong data-counter="148.5">0</strong>
+              <small>INR Lakhs</small>
+            </div>
+            <div class="metric-card">
+              <span>Family Members</span>
+              <strong data-counter="5">0</strong>
+              <small>Integrated</small>
+            </div>
+            <div class="metric-card">
+              <span>Broker Accounts</span>
+              <strong data-counter="11">0</strong>
+              <small>Synced</small>
+            </div>
+          </div>
+          <div class="allocation-mini">
+            <p>Asset Allocation</p>
+            <div class="allocation-track">
+              <span style="--w: 42%; --c: var(--clr-blue);">Equities</span>
+              <span style="--w: 26%; --c: var(--clr-green);">Mutual Funds</span>
+              <span style="--w: 14%; --c: var(--clr-amber);">Gold</span>
+              <span style="--w: 12%; --c: var(--clr-rose);">Insurance</span>
+              <span style="--w: 6%; --c: var(--clr-slate);">Other</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="features section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Core Capabilities</p>
+          <h2>Track every layer of wealth with clarity.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <h3>Multi-Broker Stock Tracking</h3>
+            <p>Monitor stocks across broker accounts in one unified stream.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Sector Allocation Insights</h3>
+            <p>Visualize equity distribution across sectors to improve diversification.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Family Portfolio Integration</h3>
+            <p>Consolidate holdings owned by every family member for a full household view.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Mutual Funds Across Brokers</h3>
+            <p>Track mutual fund investments regardless of where they are purchased.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Family-Level MF Monitoring</h3>
+            <p>Combine mutual fund performance across members into one timeline.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Asset & Equity Class Exposure</h3>
+            <p>Break down funds by equity, debt, hybrid, large-cap, mid-cap, and small-cap.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Consolidated Portfolio Overview</h3>
+            <p>View equities, mutual funds, insurance, gold, and other assets in one dashboard.</p>
+          </article>
+          <article class="feature-card">
+            <h3>Interactive Dashboards & Reports</h3>
+            <p>Use dynamic visuals and trend reports to make informed financial decisions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="dashboard section">
+      <div class="container">
+        <div class="section-head split">
+          <div>
+            <p class="eyebrow">Unified Dashboard</p>
+            <h2>One command center for your financial life.</h2>
+          </div>
+          <div class="tabs" role="tablist" aria-label="Dashboard sections">
+            <button class="tab active" data-panel="equity" type="button">Equity</button>
+            <button class="tab" data-panel="funds" type="button">Funds</button>
+            <button class="tab" data-panel="household" type="button">Household</button>
+          </div>
+        </div>
+
+        <div class="dashboard-panel active" id="equity">
+          <div class="panel-card">
+            <h3>Sector-Based Allocation</h3>
+            <div class="bars">
+              <div><span>Financials</span><i style="--v: 78%"></i></div>
+              <div><span>Technology</span><i style="--v: 64%"></i></div>
+              <div><span>Healthcare</span><i style="--v: 49%"></i></div>
+              <div><span>Energy</span><i style="--v: 37%"></i></div>
+              <div><span>Consumer</span><i style="--v: 41%"></i></div>
+            </div>
+          </div>
+          <div class="panel-card">
+            <h3>Broker Distribution</h3>
+            <ul class="kpi-list">
+              <li><span>Zerodha</span><strong>33%</strong></li>
+              <li><span>ICICI Direct</span><strong>29%</strong></li>
+              <li><span>Groww</span><strong>24%</strong></li>
+              <li><span>Others</span><strong>14%</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="dashboard-panel" id="funds">
+          <div class="panel-card">
+            <h3>Asset Class Mix</h3>
+            <ul class="kpi-list">
+              <li><span>Equity Funds</span><strong>52%</strong></li>
+              <li><span>Debt Funds</span><strong>28%</strong></li>
+              <li><span>Hybrid Funds</span><strong>20%</strong></li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>Equity Class Mix</h3>
+            <ul class="kpi-list">
+              <li><span>Large Cap</span><strong>44%</strong></li>
+              <li><span>Mid Cap</span><strong>34%</strong></li>
+              <li><span>Small Cap</span><strong>22%</strong></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="dashboard-panel" id="household">
+          <div class="panel-card">
+            <h3>Family Wealth Map</h3>
+            <ul class="kpi-list">
+              <li><span>Primary Investor</span><strong>41%</strong></li>
+              <li><span>Partner</span><strong>27%</strong></li>
+              <li><span>Parents</span><strong>21%</strong></li>
+              <li><span>Children</span><strong>11%</strong></li>
+            </ul>
+          </div>
+          <div class="panel-card">
+            <h3>Monthly Trend Snapshot</h3>
+            <div class="trend-line">
+              <span style="--y: 58%"></span>
+              <span style="--y: 61%"></span>
+              <span style="--y: 55%"></span>
+              <span style="--y: 67%"></span>
+              <span style="--y: 72%"></span>
+              <span style="--y: 69%"></span>
+              <span style="--y: 76%"></span>
+              <span style="--y: 82%"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="sector-tracker section">
+      <div class="container tracker-grid">
+        <article class="tracker-copy">
+          <p class="eyebrow">Equity Intelligence</p>
+          <h2>Sector-based allocation tracking built for rebalancing decisions.</h2>
+          <p>
+            iTAP continuously maps your equity holdings to sectors so you can detect concentration
+            risk early and rebalance with confidence across brokers and family portfolios.
+          </p>
+          <ul class="tracker-points">
+            <li>Real-time sector concentration visibility</li>
+            <li>Cross-broker and family-level sector aggregation</li>
+            <li>Quick rebalance cues when exposure exceeds target bands</li>
+          </ul>
+        </article>
+
+        <article class="tracker-card">
+          <h3>Current Equity Sector Allocation</h3>
+          <div class="sector-ring" aria-label="Sector allocation chart"></div>
+          <ul class="sector-legend">
+            <li><p class="sector-name"><span style="--dot:#4f9cff"></span>Financials</p><strong>31%</strong></li>
+            <li><p class="sector-name"><span style="--dot:#31d39d"></span>Technology</p><strong>24%</strong></li>
+            <li><p class="sector-name"><span style="--dot:#f6b44f"></span>Healthcare</p><strong>18%</strong></li>
+            <li><p class="sector-name"><span style="--dot:#ff7c89"></span>Consumer</p><strong>15%</strong></li>
+            <li><p class="sector-name"><span style="--dot:#95a7c8"></span>Energy & Other</p><strong>12%</strong></li>
+          </ul>
+          <p class="tracker-note">
+            Alert: Financials currently exceed your target by <strong>5%</strong>.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="insights" class="insights section">
+      <div class="container insights-grid">
+        <article>
+          <p class="eyebrow">Transparent Reporting</p>
+          <h2>Actionable insights, not information overload.</h2>
+          <p>
+            From diversification gaps to household concentration risk, iTAP turns your data
+            into practical recommendations you can act on with confidence.
+          </p>
+        </article>
+        <article class="insight-card">
+          <h3>What you can decide faster with iTAP</h3>
+          <ul>
+            <li>Rebalance equity sector exposure before concentration grows.</li>
+            <li>Compare broker-level returns and reduce portfolio friction.</li>
+            <li>Align family-level goals with real-time asset allocation.</li>
+            <li>Track mutual fund style drift across fund houses.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="container footer-row">
+      <div>
+        <p class="eyebrow">Intelligent Asset Tracking App</p>
+        <h3>Take control of your wealth with precision.</h3>
+        <p class="copyright">Copyright © 2026 iTAP. All rights reserved.</p>
+      </div>
+      <!-- <a class="btn" href="#">Request Early Access</a> -->
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
